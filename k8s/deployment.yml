@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: flask-login-app
-        image: aditya81888/flask-login-app:2c4e2849f659981a55c1458a954f9235d8240be0
+        image: aditya81888/flask-login-app:72e843dd27f8a65771e719a4ceef59a9ef3a27b1
         ports:
         - containerPort: 5000
         resources:
