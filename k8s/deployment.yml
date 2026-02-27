@@ -1,0 +1,28 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: flask-login-app
+  labels:
+    app: flask-login-app
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: flask-login-app
+  template:
+    metadata:
+      labels:
+        app: flask-login-app
+    spec:
+      containers:
+      - name: flask-login-app
+        image: aditya81888/flask-login-app:1.0
+        ports:
+        - containerPort: 5000
+        resources:
+          requests:
+            cpu: 100m
+            memory: 128Mi
+          limits:
+            cpu: 250m
+            memory: 256Mi
