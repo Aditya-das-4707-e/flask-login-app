@@ -13,7 +13,7 @@ def login():
             session["user"] = username
             return redirect(url_for("Welcome"))
         else:
-            return Response ("Invalid credentials! try again", mimetype="text/plain") #If you return HTML then do not set mimetype. 
+            return Response ("Invalid credentials! try again please", mimetype="text/plain") #If you return HTML then do not set mimetype. 
     return '''
     <!DOCTYPE html>
     <html>
